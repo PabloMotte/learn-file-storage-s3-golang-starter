@@ -1,0 +1,6 @@
+#!/bin/sh
+sqlite3 tubely.db
+
+select * from users;
+.exit
+

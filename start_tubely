@@ -1,0 +1,3 @@
+#!/bin/sh
+echo "Rebuilding Tubely server..."
+go build -o out && ./out
